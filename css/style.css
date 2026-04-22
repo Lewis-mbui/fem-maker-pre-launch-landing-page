@@ -25,6 +25,11 @@
   --color-grey: hsl(224, 14%, 53%);
   --color-white: hsl(0, 0%, 100%);
   --color-red: hsl(343, 100%, 58%);
+  
+  --fw-500: 500;
+  --fw-800: 800;
+  
+  --ff-primary: 'Manrope', sans-serif;
 }
 
 /* RESET STYLES */
@@ -94,4 +99,32 @@ svg {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+body {
+  font-family: var(--ff-primary);
+  text-align: center;
+  padding: 1rem;
+  font-size: 1rem;
+  color: var(--color-grey);
+  background-color: var(--color-bg);
+}
+
+h1, h2, h3 {
+  font-weight: var(--fw-800);
+  line-height: 1.1;
+  color: var(--color-white);
+}
+
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.25rem;
 }
