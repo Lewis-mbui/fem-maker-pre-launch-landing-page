@@ -478,11 +478,19 @@ h3 {
   gap: .125rem;
 }
 
+.form-group.error .error-tag {
+  display: block;
+}
+
+.form-group.error .email-input {
+  border-color: var(--color-red);
+}
+
 .email-input {
   width: 100%;
 }
 
-.error {
+.error-tag {
   display: none;
 
   color: var(--color-red);
