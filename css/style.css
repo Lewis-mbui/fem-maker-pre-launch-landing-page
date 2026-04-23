@@ -320,6 +320,26 @@ h3 {
   }
 }
 
+@media (min-width: 65em) {
+  .features__list {
+    grid-template-columns: repeat(4, 1fr);
+    max-width: none;
+    gap: 2rem;
+    align-items: start;
+    min-height: 340px;
+  }
+
+  .feature {
+    grid-template-columns: 1fr;
+    max-width: none;
+  }
+
+  .feature:nth-child(even) {
+    align-self: end;
+  }
+
+}
+
 /* UTILITY STYLES */
 .text-color-blue {
   color: var(--color-accent);
