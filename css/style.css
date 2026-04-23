@@ -200,3 +200,25 @@ h3 {
     margin: 0;
   }
 }
+
+/* HERO */
+.hero {
+  /* background-color: darkred; */
+  padding: 18rem 0 3rem;
+  background-image: url('/assets/images/illustration-hero-mobile.png');
+  background-repeat: no-repeat;
+  background-size: 400px;
+  background-position: center top;
+}
+
+.hero__wrapper {
+  display: grid;
+  justify-items: center;
+  gap: 2rem;
+}
+
+
+/* UTILITY STYLES */
+.text-color-blue {
+  color: var(--color-accent);
+}
