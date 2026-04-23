@@ -450,6 +450,61 @@ h3 {
   }
 }
 
+/* CTA */
+.cta {
+  padding-bottom: 8rem;
+}
+
+.cta__title {
+  max-width: 15ch;
+  margin: 0 auto;
+  margin-bottom: 2rem;
+}
+
+.notify-form {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.form-group {
+  display: grid;
+  gap: .125rem;
+}
+
+.email-input {
+  width: 100%;
+}
+
+.error {
+  display: none;
+
+  color: var(--color-red);
+  justify-self: start;
+  margin-left: 1rem;
+}
+
+@media (min-width: 25em) {
+  .cta__title {
+    max-width: none;
+  }
+
+  .notify-form {
+    grid-template-columns: 1fr auto;
+    max-width: 430px;
+    gap: .5rem;
+    margin: 0 auto;
+    align-items: start;
+  }
+
+  .notify-form .btn {
+    justify-self: start;
+  }
+}
+
+@media (min-width: 37.5em) {
+  
+}
+
 /* UTILITY STYLES */
 .text-color-blue {
   color: var(--color-accent);
