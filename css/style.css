@@ -121,6 +121,7 @@ h1, h2, h3 {
 
 h1 {
   font-size: 2rem;
+  font-size: clamp(2rem, 1.4827586206896552rem + 2.206896551724138vw, 3rem);
 }
 
 h2 {
@@ -204,6 +205,7 @@ h3 {
 /* HERO */
 .hero {
   /* background-color: darkred; */
+  /* padding: 6.25rem 0 3rem; */
   padding: 18rem 0 3rem;
   background-image: url('/assets/images/illustration-hero-mobile.png');
   background-repeat: no-repeat;
@@ -215,6 +217,38 @@ h3 {
   display: grid;
   justify-items: center;
   gap: 2rem;
+}
+
+@media (min-width: 37.5em) {
+  .hero {
+    padding: 6rem 0 3rem;
+     background-image: url(/assets/images/illustration-hero-left.svg),
+      url(/assets/images/bg-hero-squiggle.svg), url(/assets/images/illustration-hero-right.svg);
+
+    background-size: 330px, 300px, 330px;
+    background-position: left -180px center, center, right -180px center;
+  }
+
+  .hero__title {
+    max-width: 16ch;
+  }
+
+  .hero__text  {
+    max-width: 48ch;
+  }
+
+  @media (min-width: 50em) {
+    .hero {
+       padding: 7rem 0 6rem;
+      background-size: 330px, 400px, 330px;
+    }
+  }
+
+  @media (min-width: 50em) {
+    .hero {
+      background-position: left -80px center, center, right -80px center;
+    }
+  }
 }
 
 
