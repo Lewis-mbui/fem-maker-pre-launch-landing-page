@@ -137,6 +137,13 @@ h3 {
   margin: 0 auto;
 }
 
+.main-container {
+  background-image: url('/assets/images/bg-footer-squiggle.svg  ');
+  background-size: contain;
+  background-position: center bottom 6rem;
+  background-repeat: no-repeat;
+}
+
 /* BUTTONS */
 .btn {
   border: 0;
@@ -167,7 +174,7 @@ h3 {
 .email-input {
   border: 0;
   outline: 0;
-  padding: var(--padding-v-btns);
+  padding: var(--padding-v-btns) 1rem;
   border-radius: 100vw;
   color: var(--color-white);
   background-color: var(--color-primary);
