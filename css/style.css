@@ -253,8 +253,7 @@ h3 {
 
 /* FEATURES */
 .features {
-  /* background-color: darkred; */
-  padding-top: 3rem;
+  padding: 3rem 0;
 }
 
 .features__list {
@@ -326,7 +325,7 @@ h3 {
     max-width: none;
     gap: 2rem;
     align-items: start;
-    min-height: 340px;
+    min-height: 21.25rem;
   }
 
   .feature {
@@ -338,6 +337,117 @@ h3 {
     align-self: end;
   }
 
+}
+
+/* PLANS */
+.plans {
+  padding: 3rem 0;
+}
+
+.plans__title {
+  margin-bottom: 2rem;
+}
+
+.plans__grid {
+  margin: 3rem auto;
+  display: grid;
+  max-width: 23.75rem; /*380px*/
+  gap: 3rem;
+}
+
+.plan {
+  text-align: left;
+  position: relative;
+  padding: 3rem 2rem 2rem;
+  border-radius: .5rem;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.plan.featured {
+  color: var(--color-bg);
+  background-color: var(--color-accent);
+}
+
+.plan__icon {
+  position: absolute;
+  top: 0;
+  transform: translateY(-50%);
+}
+
+.plan__title {
+  margin-bottom: 1.5rem;
+}
+
+.plan.featured .plan__title {
+  color: var(--color-bg);
+}
+
+.plan__text {
+  opacity: .5;
+}
+
+.plan__category {
+  font-weight: var(--fw-800);
+  font-size: 2.8125rem;
+  line-height: 1;
+  margin: 2rem 0;
+}
+
+.plan__category:has(span) {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.plan__category span {
+  font-size: 1rem;
+  font-weight: var(--fw-500);
+  opacity: .5;
+}
+
+.plan__features {
+  display: grid;
+  gap: 1rem;
+}
+
+.plan__features li {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+}
+
+.plan__features li::before {
+  content: '';
+  width: 12px;
+  height: 9px;
+  background-image: url('/assets/images/icon-check-free.svg');
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.plan.featured .plan__features li::before {
+  background-image: url('/assets/images/icon-check.svg');
+}
+
+@media (min-width: 45em) {
+  .plans__grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 1.5rem;
+    max-width: 900px;
+    margin: 5rem auto;
+  }
+
+  .plans__text {
+    max-width: 60ch;
+    margin: 0 auto;
+  }
+
+  .plan.featured {
+    padding: 4rem 2rem 3rem;
+  }
 }
 
 /* UTILITY STYLES */
