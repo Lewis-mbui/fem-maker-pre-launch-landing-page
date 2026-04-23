@@ -131,6 +131,11 @@ h3 {
   font-size: 1.25rem;
 }
 
+.wrapper {
+  width: min(calc(100% - 2rem), 1100px);
+  margin: 0 auto;
+}
+
 /* BUTTONS */
 .btn {
   border: 0;
@@ -179,4 +184,19 @@ h3 {
 
 .email-input.error {
   border-color: var(--color-red);
+}
+
+/* HEADER */
+.header {
+  padding: 3rem 0;
+}
+
+.header__logo {
+  margin: 0 auto;
+}
+
+@media (min-width: 37.5em) {
+  .header__logo {
+    margin: 0;
+  }
 }
