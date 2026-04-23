@@ -259,7 +259,7 @@ h3 {
 
 .features__list {
   display: grid;
-  outline: 2px solid red;
+  /* outline: 2px solid red; */
   gap: 3.5rem;
 }
 
@@ -284,6 +284,40 @@ h3 {
   width: 70px;
   aspect-ratio: 1 / 1;
   object-fit: contain;
+}
+
+.feature__text {
+  max-width: 30ch;
+  margin: 0 auto;
+}
+
+@media (min-width: 37.5em) {
+  .features__list {
+    max-width: 600px;
+    margin: 0 auto;
+    justify-items: start;
+  }
+
+  .feature {
+    grid-template-columns: auto 1fr;
+    gap: 3rem;
+    text-align: left;
+    max-width: 32rem;
+    align-items: center;
+    /* outline: 2px solid lightpink; */
+  }
+
+  .feature:nth-child(odd) {
+    justify-self: end;
+  }
+
+  .feature__icon-container {
+    justify-self: start;
+  }
+
+  .feature__text {
+    max-width: none;
+  }
 }
 
 /* UTILITY STYLES */
