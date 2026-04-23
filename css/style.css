@@ -251,6 +251,40 @@ h3 {
   }
 }
 
+/* FEATURES */
+.features {
+  /* background-color: darkred; */
+  padding-top: 3rem;
+}
+
+.features__list {
+  display: grid;
+  outline: 2px solid red;
+  gap: 3.5rem;
+}
+
+.feature {
+  display: grid;
+  gap: 2rem;
+}
+
+.feature__title {
+  margin-bottom: .75rem;
+}
+
+.feature__icon-container {
+  background-color: var(--color-primary);
+  display: inline-block;
+  padding: 2rem;
+  border-radius: 3rem;
+  justify-self: center;
+}
+
+.feature__icon-container img {
+  width: 70px;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
 
 /* UTILITY STYLES */
 .text-color-blue {
